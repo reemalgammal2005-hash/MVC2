@@ -13,6 +13,9 @@ namespace MVC02.Service.Classes
         private readonly IPlaneRepo planeRepo;
         private readonly IMemberShipRepo memberShipRepo;
 
+
+
+
         public PlanService(IPlaneRepo planeRepo, IMemberShipRepo memberShipRepo)
         {
             this.planeRepo = planeRepo;
